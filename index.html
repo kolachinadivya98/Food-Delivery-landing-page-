@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickBite | Premium Food Delivery</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Quick<span>Bite</span></div>
+            
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li class="dropdown">
+                    <a href="#menu" class="dropbtn">Categories <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="#"><i class="fas fa-pizza-slice"></i> Italian</a>
+                        <a href="#"><i class="fas fa-hamburger"></i> American</a>
+                        <a href="#"><i class="fas fa-leaf"></i> Vegan</a>
+                        <a href="#"><i class="fas fa-ice-cream"></i> Desserts</a>
+                    </div>
+                </li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><button class="btn-login">Login</button></li>
+            </ul>
+
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="badge">🔥 50% Off Your First Order</div>
+            <h1>Premium Quality <br> Food at Your <span>Doorstep</span></h1>
+            <p>Order from the best local restaurants and enjoy fresh meals delivered in under 30 minutes with our lightning-fast service.</p>
+            <div class="hero-btns">
+                <button class="btn-primary">Order Now</button>
+                <button class="btn-secondary">Explore Menu</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="Delicious Food">
+        </div>
+    </section>
+
+    <section class="how-it-works">
+        <h2 class="section-title">Hungry? <span>Follow 3 Steps</span></h2>
+        <div class="steps-container">
+            <div class="step">
+                <div class="step-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <h3>Set Location</h3>
+                <p>Tell us where you are so we can find nearby kitchens.</p>
+            </div>
+            <div class="step">
+                <div class="step-icon"><i class="fas fa-utensils"></i></div>
+                <h3>Pick Your Food</h3>
+                <p>Choose from thousands of menus and local favorites.</p>
+            </div>
+            <div class="step">
+                <div class="step-icon"><i class="fas fa-truck"></i></div>
+                <h3>Fast Delivery</h3>
+                <p>Watch the magic happen as food arrives in minutes.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <h2 class="section-title">Popular <span>Dishes</span></h2>
+        <div class="swiper menu-slider">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide card">
+                    <div class="card-img"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400" alt="Pizza"></div>
+                    <div class="card-info">
+                        <h3>Margherita Pizza</h3>
+                        <p>Mozzarella, basil, and tomato sauce.</p>
+                        <span class="price">$12.99</span>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="swiper-slide card">
+                    <div class="card-img"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400" alt="Burger"></div>
+                    <div class="card-info">
+                        <h3>Steakhouse Burger</h3>
+                        <p>Double beef with pepper jack cheese.</p>
+                        <span class="price">$14.50</span>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="swiper-slide card">
+                    <div class="card-img"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400" alt="Salad"></div>
+                    <div class="card-info">
+                        <h3>Salmon Power Bowl</h3>
+                        <p>Fresh salmon, avocado, and greens.</p>
+                        <span class="price">$16.00</span>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="swiper-slide card">
+                    <div class="card-img"><img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=400" alt="Pasta"></div>
+                    <div class="card-info">
+                        <h3>Fettuccine Alfredo</h3>
+                        <p>Creamy white sauce with parmesan.</p>
+                        <span class="price">$13.25</span>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <section id="offers" class="offers">
+        <div class="offer-box promo-1">
+            <h3>Buy 1 Get 1 Free</h3>
+            <p>On all Pepperoni Pizzas this Friday!</p>
+            <button class="btn-primary">Claim Now</button>
+        </div>
+        <div class="offer-box promo-2">
+            <h3>Weekend Special</h3>
+            <p>Free delivery on orders above $30.</p>
+            <button class="btn-primary">Order Now</button>
+        </div>
+    </section>
+
+    <section id="reviews" class="reviews">
+        <h2 class="section-title">What Our <span>Customers Say</span></h2>
+        <div class="review-grid">
+            <div class="review-card">
+                <p>"The fastest delivery I've ever experienced. The food was still steaming hot!"</p>
+                <div class="user">
+                    <img src="https://i.pravatar.cc/150?img=32" alt="User">
+                    <div>
+                        <h4>Sarah Johnson</h4>
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <p>"The app is so easy to use. I love the variety of restaurants available here."</p>
+                <div class="user">
+                    <img src="https://i.pravatar.cc/150?img=12" alt="User">
+                    <div>
+                        <h4>Mike Ross</h4>
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-banner">
+        <h2>Download the QuickBite App</h2>
+        <p>Get 10% cashback on every order made via the mobile app.</p>
+        <div class="app-btns">
+            <button class="btn-dark"><i class="fab fa-apple"></i> App Store</button>
+            <button class="btn-dark"><i class="fab fa-google-play"></i> Play Store</button>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="logo">Quick<span>Bite</span></div>
+                <p>Bringing your favorite meals closer to you since 2024.</p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <a href="#">Help Center</a>
+                <a href="#">Report Issue</a>
+                <a href="#">Privacy</a>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <div class="newsletter">
+                    <input type="email" placeholder="Email Address">
+                    <button><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 QuickBite Delivery Services. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
